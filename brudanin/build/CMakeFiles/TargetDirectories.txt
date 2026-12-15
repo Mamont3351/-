@@ -1,0 +1,5 @@
+/home/ubuntu/brudanin/build/CMakeFiles/SimplePaint.dir
+/home/ubuntu/brudanin/build/CMakeFiles/edit_cache.dir
+/home/ubuntu/brudanin/build/CMakeFiles/rebuild_cache.dir
+/home/ubuntu/brudanin/build/CMakeFiles/SimplePaint_autogen_timestamp_deps.dir
+/home/ubuntu/brudanin/build/CMakeFiles/SimplePaint_autogen.dir

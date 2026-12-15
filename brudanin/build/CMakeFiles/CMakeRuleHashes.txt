@@ -1,0 +1,4 @@
+# Hashes of file build rules.
+1b1833f84d68889423e7dad8b885d5d1 CMakeFiles/SimplePaint_autogen
+1b1833f84d68889423e7dad8b885d5d1 CMakeFiles/SimplePaint_autogen_timestamp_deps
+dd68ed9248ebce42678cdfb690520497 SimplePaint_autogen/timestamp
